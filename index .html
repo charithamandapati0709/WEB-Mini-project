@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFest - College Event Management</title>
+  <link rel="stylesheet" href="style .css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Campus<span>Fest</span></h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h2>Welcome to CampusFest 2026</h2>
+    <p>Plan, discover and join every event happening in our college — all in one place.</p>
+    <a href="#events" class="btn">Explore Events</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="title">About Us</h2>
+    <p class="about-text">
+      CampusFest is the official event management website of our college. Students can
+      view upcoming technical, cultural and sports events, check the schedule and register
+      online. Organisers can share event details with everyone easily.
+    </p>
+    <div class="stats">
+      <div class="stat"><h3>50+</h3><p>Events</p></div>
+      <div class="stat"><h3>3000+</h3><p>Students</p></div>
+      <div class="stat"><h3>20+</h3><p>Clubs</p></div>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events" class="section light">
+    <h2 class="title">Upcoming Events</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag tech">Technical</span>
+        <h3>Hackathon 24hrs</h3>
+        <p>Build creative solutions to real problems with your team.</p>
+        <p class="info">📅 12 Jan 2026 &nbsp; 📍 CSE Lab</p>
+      </div>
+      <div class="card">
+        <span class="tag tech">Technical</span>
+        <h3>Code Quiz</h3>
+        <p>Test your C, Python and logic skills in a fun quiz.</p>
+        <p class="info">📅 14 Jan 2026 &nbsp; 📍 Seminar Hall</p>
+      </div>
+      <div class="card">
+        <span class="tag culture">Cultural</span>
+        <h3>Dance Battle</h3>
+        <p>Show your moves in solo and group dance competitions.</p>
+        <p class="info">📅 18 Jan 2026 &nbsp; 📍 Open Auditorium</p>
+      </div>
+      <div class="card">
+        <span class="tag culture">Cultural</span>
+        <h3>Music Night</h3>
+        <p>An evening of live bands and singing performances.</p>
+        <p class="info">📅 19 Jan 2026 &nbsp; 📍 Main Ground</p>
+      </div>
+      <div class="card">
+        <span class="tag sports">Sports</span>
+        <h3>Cricket Tournament</h3>
+        <p>Inter-branch cricket matches for all years.</p>
+        <p class="info">📅 22 Jan 2026 &nbsp; 📍 Sports Ground</p>
+      </div>
+      <div class="card">
+        <span class="tag sports">Sports</span>
+        <h3>Chess Championship</h3>
+        <p>Battle of minds — knockout chess rounds.</p>
+        <p class="info">📅 24 Jan 2026 &nbsp; 📍 Library Hall</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule" class="section">
+    <h2 class="title">Event Schedule</h2>
+    <table>
+      <thead>
+        <tr><th>Date</th><th>Event</th><th>Time</th><th>Venue</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>12 Jan</td><td>Hackathon</td><td>9:00 AM</td><td>CSE Lab</td></tr>
+        <tr><td>14 Jan</td><td>Code Quiz</td><td>10:00 AM</td><td>Seminar Hall</td></tr>
+        <tr><td>18 Jan</td><td>Dance Battle</td><td>4:00 PM</td><td>Open Auditorium</td></tr>
+        <tr><td>19 Jan</td><td>Music Night</td><td>6:00 PM</td><td>Main Ground</td></tr>
+        <tr><td>22 Jan</td><td>Cricket Tournament</td><td>8:00 AM</td><td>Sports Ground</td></tr>
+        <tr><td>24 Jan</td><td>Chess Championship</td><td>11:00 AM</td><td>Library Hall</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Registration Section -->
+  <section id="register" class="section light">
+    <h2 class="title">Register for an Event</h2>
+    <form class="form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" placeholder="e.g. 26CSE001" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@college.edu" required>
+
+      <label for="branch">Branch</label>
+      <select id="branch">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+      </select>
+
+      <label for="event">Choose Event</label>
+      <select id="event">
+        <option>Hackathon</option>
+        <option>Code Quiz</option>
+        <option>Dance Battle</option>
+        <option>Music Night</option>
+        <option>Cricket Tournament</option>
+        <option>Chess Championship</option>
+      </select>
+
+      <button type="submit" class="btn">Register Now</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="title">Contact Us</h2>
+    <div class="contact">
+      <p>📧 events@college.edu</p>
+      <p>📞 +91 98765 43210</p>
+      <p>📍 ABC College of Engineering, Hyderabad</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 CampusFest | Made by a B.Tech 1st Year CSE Student</p>
+  </footer>
+
+</body>
+</html>
